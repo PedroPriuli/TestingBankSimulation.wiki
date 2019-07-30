@@ -10,4 +10,9 @@ https://github.com/PedroPriuli/TestingBankSimulation/blob/master/files_googledri
 
 Use Visual Studio 2015 IDE> = to Manage .NET 4.71 Projects
 
+***
 
+(documentation)<br/>
+https://github.com/PedroPriuli/TestingBankSimulation/blob/master/documentation
+
+Use reader PDF to access documentation file
